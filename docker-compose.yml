@@ -71,7 +71,7 @@ services:
 
   # Catches all outgoing mail. Read it at http://localhost:8025.
   mailpit:
-    image: axllent/mailpit:v1.33.1
+    image: axllent/mailpit:v1.34.0
     ports:
       - "8025:8025"
       - "1025:1025"
